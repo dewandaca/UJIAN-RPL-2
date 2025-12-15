@@ -1,0 +1,2030 @@
+2025-12-09 22:40:17.835 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    
+    create table tasks (
+       id bigint not null auto_increment,
+        description varchar(500),
+        due_date date,
+        is_important bit not null,
+        is_urgent bit not null,
+        status varchar(255) not null,
+        title varchar(100) not null,
+        primary key (id)
+    ) engine=InnoDB
+2025-12-09 22:40:18.440 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:40:18.456 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:40:18.457 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:40:18.470 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:40:18.471 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:40:18.472 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:40:18.477 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:40:18.479 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:40:18.480 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:40:18.485 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:40:18.487 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:40:18.488 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:42:08.965 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:42:09.015 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:42:09.022 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:42:09.059 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:42:09.065 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:42:09.067 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:42:09.077 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:42:09.084 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:42:09.088 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:42:09.112 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:42:09.132 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:42:09.147 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:43:14.249 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:43:14.261 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:43:14.262 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:43:14.274 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:43:14.277 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:43:14.277 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:43:14.282 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:43:14.284 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:43:14.285 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:43:14.287 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:43:14.289 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:43:14.290 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:44:04.568 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        tasks
+        (description, due_date, is_important, is_urgent, status, title) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-12-09 22:44:04.571 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [VARCHAR] - [lawnelaWNelaWNElkawJE]
+2025-12-09 22:44:04.572 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [DATE] - [2025-12-18]
+2025-12-09 22:44:04.573 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [3] as [BOOLEAN] - [true]
+2025-12-09 22:44:04.574 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [4] as [BOOLEAN] - [false]
+2025-12-09 22:44:04.574 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [5] as [VARCHAR] - [TODO]
+2025-12-09 22:44:04.574 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [6] as [VARCHAR] - [nonton bokep]
+2025-12-09 22:44:04.644 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:04.645 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:44:04.645 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:44:04.647 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:04.647 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:44:04.647 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:44:04.657 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:04.657 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:44:04.658 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:44:04.659 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:04.660 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:44:04.660 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:44:07.456 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:07.458 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:44:07.458 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:44:07.462 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:07.463 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:44:07.464 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:44:07.469 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:07.470 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:44:07.471 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:44:07.475 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:44:07.477 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:44:07.477 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:45:03.244 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    update
+        tasks 
+    set
+        description=?,
+        due_date=?,
+        is_important=?,
+        is_urgent=?,
+        status=?,
+        title=? 
+    where
+        id=?
+2025-12-09 22:45:03.245 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [VARCHAR] - [lawnelaWNelaWNElkawJE]
+2025-12-09 22:45:03.245 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [DATE] - [2025-12-18]
+2025-12-09 22:45:03.245 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [3] as [BOOLEAN] - [true]
+2025-12-09 22:45:03.245 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [4] as [BOOLEAN] - [false]
+2025-12-09 22:45:03.246 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [5] as [VARCHAR] - [DONE]
+2025-12-09 22:45:03.246 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [6] as [VARCHAR] - [nonton bokep]
+2025-12-09 22:45:03.246 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [7] as [BIGINT] - [1]
+2025-12-09 22:45:03.276 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:45:03.278 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:45:03.280 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:45:03.290 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:45:03.292 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:45:03.294 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:45:03.304 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:45:03.306 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:45:03.308 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:45:03.313 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:45:03.314 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:45:03.314 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:47:04.285 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:04.316 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:47:04.319 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:47:04.342 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:04.356 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:47:04.368 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:47:04.415 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:04.417 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:47:04.418 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:47:04.425 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:04.427 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:47:04.430 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:47:29.494 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_0_,
+        task0_.description as descript2_0_0_,
+        task0_.due_date as due_date3_0_0_,
+        task0_.is_important as is_impor4_0_0_,
+        task0_.is_urgent as is_urgen5_0_0_,
+        task0_.status as status6_0_0_,
+        task0_.title as title7_0_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.id=?
+2025-12-09 22:47:29.497 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BIGINT] - [1]
+2025-12-09 22:47:29.525 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        tasks 
+    where
+        id=?
+2025-12-09 22:47:29.526 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BIGINT] - [1]
+2025-12-09 22:47:29.602 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:29.603 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:47:29.603 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:47:29.605 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:29.606 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:47:29.606 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:47:29.608 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:29.608 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:47:29.610 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:47:29.611 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:47:29.612 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:47:29.613 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:51:39.717 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:51:39.758 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:51:39.761 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:51:39.785 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:51:39.786 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:51:39.786 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:51:39.792 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:51:39.793 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:51:39.793 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:51:39.797 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:51:39.799 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:51:39.799 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:54:29.800 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:29.826 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:54:29.827 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:54:29.840 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:29.842 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:54:29.843 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:54:29.848 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:29.849 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:54:29.850 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:54:29.854 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:29.856 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:54:29.856 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:54:32.291 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:32.292 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:54:32.292 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:54:32.295 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:32.296 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:54:32.296 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:54:32.298 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:32.305 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:54:32.305 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:54:32.307 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:54:32.308 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:54:32.308 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:56:35.864 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:56:35.883 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:56:35.886 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:56:35.905 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:56:35.907 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:56:35.912 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:56:35.935 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:56:35.938 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:56:35.938 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:56:35.945 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:56:35.946 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:56:35.946 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:57:36.650 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        tasks
+        (description, due_date, is_important, is_urgent, status, title) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-12-09 22:57:36.651 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [VARCHAR] - [main padel bersama teman2 ku tercinta]
+2025-12-09 22:57:36.651 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [DATE] - [2025-12-18]
+2025-12-09 22:57:36.652 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [3] as [BOOLEAN] - [true]
+2025-12-09 22:57:36.652 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [4] as [BOOLEAN] - [true]
+2025-12-09 22:57:36.652 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [5] as [VARCHAR] - [TODO]
+2025-12-09 22:57:36.652 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [6] as [VARCHAR] - [Main Padel]
+2025-12-09 22:57:36.704 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:57:36.706 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:57:36.706 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:57:36.714 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:57:36.715 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:57:36.715 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:57:36.721 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:57:36.723 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:57:36.723 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:57:36.725 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:57:36.726 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:57:36.727 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:59:00.697 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:59:00.731 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:59:00.732 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:59:00.774 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:59:00.776 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:59:00.777 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 22:59:00.785 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:59:00.786 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 22:59:00.787 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 22:59:00.793 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 22:59:00.796 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 22:59:00.797 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:04:41.886 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:04:41.911 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:04:41.913 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:04:41.941 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:04:41.945 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:04:41.946 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:04:41.954 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:04:41.955 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:04:41.956 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:04:41.959 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:04:41.960 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:04:41.960 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:06:22.460 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:06:22.462 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:06:22.462 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:06:22.471 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:06:22.472 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:06:22.473 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:06:22.480 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:06:22.483 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:06:22.484 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:06:22.487 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:06:22.488 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:06:22.489 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:07:48.311 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:07:48.333 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:07:48.335 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:07:48.363 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:07:48.365 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:07:48.365 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:07:48.370 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:07:48.371 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:07:48.371 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:07:48.375 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:07:48.376 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:07:48.376 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:09:11.113 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:09:11.124 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:09:11.125 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:09:11.148 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:09:11.150 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:09:11.150 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:09:11.153 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:09:11.155 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:09:11.156 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:09:11.160 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:09:11.161 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:09:11.161 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:11:10.961 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:11:10.974 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:11:10.974 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:11:10.996 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:11:10.998 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:11:10.999 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:11:11.003 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:11:11.004 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:11:11.005 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:11:11.008 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:11:11.009 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:11:11.009 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:19:06.967 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:19:07.006 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:19:07.007 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:19:07.112 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:19:07.116 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:19:07.118 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-09 23:19:07.129 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:19:07.131 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-09 23:19:07.132 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-09 23:19:07.138 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-09 23:19:07.140 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-09 23:19:07.141 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:50:53.864 [AWT-EventQueue-0] ERROR com.zaxxer.hikari.pool.HikariPool - EisenhowerMatrixPool - Exception during pool initialization.
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:175)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100)
+	at com.zaxxer.hikari.HikariDataSource.<init>(HikariDataSource.java:81)
+	at ujian.config.AppConfig.dataSource(AppConfig.java:69)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf.CGLIB$dataSource$0(<generated>)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf$$FastClassBySpringCGLIB$$5f701200.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:244)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:331)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf.dataSource(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:154)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:648)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:481)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1352)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1195)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.resolveBeanReference(ConfigurationClassEnhancer.java:362)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:334)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf.dataSource(<generated>)
+	at ujian.config.AppConfig.sessionFactory(AppConfig.java:78)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf.CGLIB$sessionFactory$1(<generated>)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf$$FastClassBySpringCGLIB$$5f701200.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:244)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:331)
+	at ujian.config.AppConfig$$EnhancerBySpringCGLIB$$e79691bf.sessionFactory(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:154)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:648)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:481)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1352)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1195)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:276)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1391)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1311)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:911)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:788)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:224)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1372)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:582)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:542)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:208)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:955)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:921)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:583)
+	at org.springframework.context.annotation.AnnotationConfigApplicationContext.<init>(AnnotationConfigApplicationContext.java:93)
+	at ujian.Main.lambda$0(Main.java:39)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:62)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:105)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:150)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:166)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:89)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:121)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:945)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	... 83 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:752)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63)
+	... 86 common frames omitted
+2025-12-15 17:50:53.876 [AWT-EventQueue-0] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'taskRepositoryImpl' defined in file [E:\kuliah\4IA01\Praktikum RPL\ujian\ujian\target\classes\ujian\repository\TaskRepositoryImpl.class]: Unsatisfied dependency expressed through constructor parameter 0; nested exception is org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sessionFactory' defined in ujian.config.AppConfig: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.orm.hibernate5.LocalSessionFactoryBean]: Factory method 'sessionFactory' threw exception; nested exception is org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSource' defined in ujian.config.AppConfig: Bean instantiation via factory method failed; nested exception is org.springframework.beans.BeanInstantiationException: Failed to instantiate [javax.sql.DataSource]: Factory method 'dataSource' threw exception; nested exception is com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to initialize pool: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-12-15 17:51:25.604 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:25.614 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:51:25.615 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:51:25.680 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:25.681 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:51:25.681 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:51:25.684 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:25.684 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:51:25.685 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:51:25.687 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:25.689 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:51:25.690 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:51:34.303 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_0_,
+        task0_.description as descript2_0_0_,
+        task0_.due_date as due_date3_0_0_,
+        task0_.is_important as is_impor4_0_0_,
+        task0_.is_urgent as is_urgen5_0_0_,
+        task0_.status as status6_0_0_,
+        task0_.title as title7_0_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.id=?
+2025-12-15 17:51:34.305 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BIGINT] - [2]
+2025-12-15 17:51:34.321 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        tasks 
+    where
+        id=?
+2025-12-15 17:51:34.322 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BIGINT] - [2]
+2025-12-15 17:51:34.356 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:34.356 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:51:34.357 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:51:34.368 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:34.370 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:51:34.370 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:51:34.383 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:34.384 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:51:34.385 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:51:34.393 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:51:34.395 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:51:34.395 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:52:03.954 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        tasks
+        (description, due_date, is_important, is_urgent, status, title) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2025-12-15 17:52:03.957 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [VARCHAR] - [party 5 orang]
+2025-12-15 17:52:03.957 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [DATE] - [2025-12-15]
+2025-12-15 17:52:03.958 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [3] as [BOOLEAN] - [true]
+2025-12-15 17:52:03.958 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [4] as [BOOLEAN] - [false]
+2025-12-15 17:52:03.958 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [5] as [VARCHAR] - [TODO]
+2025-12-15 17:52:03.959 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [6] as [VARCHAR] - [Bermain Mobile legend]
+2025-12-15 17:52:04.021 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:04.022 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:52:04.023 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:52:04.097 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:04.098 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:52:04.099 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:52:04.184 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:04.185 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:52:04.185 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:52:04.231 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:04.232 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:52:04.232 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:52:16.784 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:16.786 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:52:16.786 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:52:16.809 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:16.810 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:52:16.812 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:52:16.822 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:16.823 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:52:16.824 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:52:16.842 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:52:16.845 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:52:16.846 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:54:48.716 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:54:48.727 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:54:48.728 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:54:48.755 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:54:48.756 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:54:48.757 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [true]
+2025-12-15 17:54:48.763 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:54:48.763 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [true]
+2025-12-15 17:54:48.763 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
+2025-12-15 17:54:48.770 [AWT-EventQueue-0] DEBUG org.hibernate.SQL - 
+    select
+        task0_.id as id1_0_,
+        task0_.description as descript2_0_,
+        task0_.due_date as due_date3_0_,
+        task0_.is_important as is_impor4_0_,
+        task0_.is_urgent as is_urgen5_0_,
+        task0_.status as status6_0_,
+        task0_.title as title7_0_ 
+    from
+        tasks task0_ 
+    where
+        task0_.is_urgent=? 
+        and task0_.is_important=? 
+    order by
+        task0_.id
+2025-12-15 17:54:48.771 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [1] as [BOOLEAN] - [false]
+2025-12-15 17:54:48.771 [AWT-EventQueue-0] TRACE org.hibernate.type.descriptor.sql.BasicBinder - binding parameter [2] as [BOOLEAN] - [false]
